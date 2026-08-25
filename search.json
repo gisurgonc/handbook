@@ -2467,7 +2467,7 @@
     "href": "08-anal_SCCA.html",
     "title": "58  Anal Squamous Cell Carcinoma",
     "section": "",
-    "text": "58.1 Chemoradiation\nNCCN Guidelines\nSurgical Clinics Review Article: (Young et al. 2020)\nChemoradiation is now the standard for anal squamous cell carcinoma of the anal canal and for perianal cancers (except for small T1 lesions). Nigro protocol is the standard approach.(Nigro et al. 1983)",
+    "text": "58.1 Chemoradiation\nNCCN Guidelines\nASCRS Guidelines (stewart755?)\nSurgical Clinics Review Article: (Young et al. 2020)\nChemoradiation is the standard for anal squamous cell carcinoma of the anal canal and for perianal cancers (except for small T1 perianal lesions). Nigro protocol is the standard approach.(Nigro et al. 1983)",
     "crumbs": [
       "Anal Cancer",
       "<span class='chapter-number'>58</span>  <span class='chapter-title'>Anal Squamous Cell Carcinoma</span>"
@@ -2485,11 +2485,22 @@
     ]
   },
   {
+    "objectID": "08-anal_SCCA.html#primary-surgery",
+    "href": "08-anal_SCCA.html#primary-surgery",
+    "title": "58  Anal Squamous Cell Carcinoma",
+    "section": "58.2 Primary Surgery",
+    "text": "58.2 Primary Surgery\nPrimary surgery is appropriate for T1 perianal lesions (&lt;2cm) which are well-differentiated and do not involve the sphincter.",
+    "crumbs": [
+      "Anal Cancer",
+      "<span class='chapter-number'>58</span>  <span class='chapter-title'>Anal Squamous Cell Carcinoma</span>"
+    ]
+  },
+  {
     "objectID": "08-anal_SCCA.html#anal-intraepithelial-neoplasia",
     "href": "08-anal_SCCA.html#anal-intraepithelial-neoplasia",
     "title": "58  Anal Squamous Cell Carcinoma",
-    "section": "58.2 Anal Intraepithelial Neoplasia",
-    "text": "58.2 Anal Intraepithelial Neoplasia\nReview of diagnosis and treatment (Siddharthan et al. 2019)\nHPV vaccination has been shown to reduce the incidence of AIN in at-risk populations, particularly those &lt;26 years of age (Wei et al. 2023)\n\n\n\n\nJames, Roger D., Robert Glynne-Jones, Helen M. Meadows, et al. 2013. “Mitomycin or Cisplatin Chemoradiation with or Without Maintenance Chemotherapy for Treatment of Squamous-Cell Carcinoma of the Anus (ACT II): A Randomised, Phase 3, Open-Label, 2 × 2 Factorial Trial.” The Lancet. Oncology 14 (6): 516–24. https://doi.org/10.1016/S1470-2045(13)70086-X.\n\n\nNigro, Nd, Hg Seydel, B Considine, Vk Vaitkevicius, L Leichman, and Jj Kinzie. 1983. “Combined Preoperative Radiation and Chemotherapy for Squamous Cell Carcinoma of the Anal Canal.” Cancer 51 (10): 1826. https://doi.org/10.1002/1097-0142(19830515)51:10&lt;1826::aid-cncr2820511012&gt;3.0.co;2-l.\n\n\nSiddharthan, Ragavan V., Christian Lanciault, and Vassiliki Liana Tsikitis. 2019. “Anal Intraepithelial Neoplasia: Diagnosis, Screening, and Treatment.” Annals of Gastroenterology 32 (3): 257–63. https://doi.org/10.20524/aog.2019.0364.\n\n\nWei, Feixue, Catharina J. Alberts, Andreia Albuquerque, and Gary M. Clifford. 2023. “Impact of Human Papillomavirus Vaccine Against Anal Human Papillomavirus Infection, Anal Intraepithelial Neoplasia, and Recurrence of Anal Intraepithelial Neoplasia: A Systematic Review and Meta-Analysis.” The Journal of Infectious Diseases 228 (11): 1496–504. https://doi.org/10.1093/infdis/jiad183.\n\n\nYoung, Anne N., Elizabeth Jacob, Patrick Willauer, Levi Smucker, Raul Monzon, and Luis Oceguera. 2020. “Anal Cancer.” The Surgical Clinics of North America 100 (3): 629–34. https://doi.org/10.1016/j.suc.2020.02.007.",
+    "section": "58.3 Anal Intraepithelial Neoplasia",
+    "text": "58.3 Anal Intraepithelial Neoplasia\nTerminology:\n\nLow-grade Squamous Intraepithelial Lesion (LSIL) = AIN-1\nHigh-grade Squamous Intraepitleial Lesion (HSIL) = AIN-2/3\n\nReview of diagnosis and treatment (Siddharthan et al. 2019)\nHPV vaccination has been shown to reduce the incidence of AIN in at-risk populations, particularly those &lt;26 years of age (Wei et al. 2023)\nANCHOR trial for patients with HIV ≥35 years with biopsy-proven anal HSIL randomized to treatment vs observation. Treatment reduced progression to anal cancer by 57% compared with active monitoring (173 vs 402 cases per 100,000 person-years; P=0.03). Treatment included office-based ablative procedures, ablation or excision under anesthesia, or the administration of topical fluorouracil or imiquimod.\nReview article: (ramirez1306?)\n\n\n\n\nJames, Roger D., Robert Glynne-Jones, Helen M. Meadows, et al. 2013. “Mitomycin or Cisplatin Chemoradiation with or Without Maintenance Chemotherapy for Treatment of Squamous-Cell Carcinoma of the Anus (ACT II): A Randomised, Phase 3, Open-Label, 2 × 2 Factorial Trial.” The Lancet. Oncology 14 (6): 516–24. https://doi.org/10.1016/S1470-2045(13)70086-X.\n\n\nNigro, Nd, Hg Seydel, B Considine, Vk Vaitkevicius, L Leichman, and Jj Kinzie. 1983. “Combined Preoperative Radiation and Chemotherapy for Squamous Cell Carcinoma of the Anal Canal.” Cancer 51 (10): 1826. https://doi.org/10.1002/1097-0142(19830515)51:10&lt;1826::aid-cncr2820511012&gt;3.0.co;2-l.\n\n\nSiddharthan, Ragavan V., Christian Lanciault, and Vassiliki Liana Tsikitis. 2019. “Anal Intraepithelial Neoplasia: Diagnosis, Screening, and Treatment.” Annals of Gastroenterology 32 (3): 257–63. https://doi.org/10.20524/aog.2019.0364.\n\n\nWei, Feixue, Catharina J. Alberts, Andreia Albuquerque, and Gary M. Clifford. 2023. “Impact of Human Papillomavirus Vaccine Against Anal Human Papillomavirus Infection, Anal Intraepithelial Neoplasia, and Recurrence of Anal Intraepithelial Neoplasia: A Systematic Review and Meta-Analysis.” The Journal of Infectious Diseases 228 (11): 1496–504. https://doi.org/10.1093/infdis/jiad183.\n\n\nYoung, Anne N., Elizabeth Jacob, Patrick Willauer, Levi Smucker, Raul Monzon, and Luis Oceguera. 2020. “Anal Cancer.” The Surgical Clinics of North America 100 (3): 629–34. https://doi.org/10.1016/j.suc.2020.02.007.",
     "crumbs": [
       "Anal Cancer",
       "<span class='chapter-number'>58</span>  <span class='chapter-title'>Anal Squamous Cell Carcinoma</span>"
