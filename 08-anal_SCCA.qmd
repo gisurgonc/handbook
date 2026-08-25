@@ -2,18 +2,34 @@
 
 [NCCN Guidelines](https://www.nccn.org/professionals/physician_gls/pdf/anal_blocks.pdf)
 
+ASCRS Guidelines [@stewart755]
+
 Surgical Clinics Review Article: [@young629]
 
 ## Chemoradiation
 
-Chemoradiation is now the standard for anal squamous cell carcinoma of the anal canal and for perianal cancers (except for small T1 lesions). Nigro protocol is the standard approach.[@nigro1826]
+Chemoradiation is the standard for anal squamous cell carcinoma of the anal canal and for perianal cancers (except for small T1 perianal lesions). Nigro protocol is the standard approach.[@nigro1826]
 
 ### Restaging after chemoRT
 
 Based on the results of the ACT-II study, it may be appropriate to follow patients who have not achieved a complete clinical response with persistent anal cancer up to 6 months following completion of radiation therapy and chemotherapy as long as there is no evidence of progressive disease during this period of follow-up. Persistent disease may continue to regress even at 26 weeks from the start of treatment.[@james516]
 
+## Primary Surgery
+
+Primary surgery is appropriate for T1 perianal lesions (\<2cm) which are well-differentiated and do not involve the sphincter.
+
 ## Anal Intraepithelial Neoplasia
+
+Terminology:
+
+- Low-grade Squamous Intraepithelial Lesion (LSIL) = AIN-1
+
+- High-grade Squamous Intraepitleial Lesion (HSIL) = AIN-2/3
 
 Review of diagnosis and treatment [@siddharthan257]
 
 HPV vaccination has been shown to reduce the incidence of AIN in at-risk populations, particularly those \<26 years of age [@wei1496]
+
+ANCHOR trial for patients with HIV ≥35 years with biopsy-proven anal HSIL randomized to treatment vs observation. Treatment reduced progression to anal cancer by 57% compared with active monitoring (173 vs 402 cases per 100,000 person-years; P=0.03). Treatment included office-based ablative procedures, ablation or excision under anesthesia, or the administration of topical fluorouracil or imiquimod.
+
+Review article: [@ramirez1306]

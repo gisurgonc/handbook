@@ -2,10 +2,8 @@
 
 ## Trans-abdominal Rectal Surgery
 
-- Low anterior resection: Removal of the rectum with an anastomosis between colon and distal rectum
-\
-- Hartmann resection: Removal of the rectum with end colostomy. The rectal stump is stapled. The anal sphincters are left in situ
-\
+- Low anterior resection: Removal of the rectum with an anastomosis between colon and distal rectum\
+- Hartmann resection: Removal of the rectum with end colostomy. The rectal stump is stapled. The anal sphincters are left in situ\
 - Abdominoperineal resection: Removal of rectum and anus from both an abdominal and perineal approach. The anal sphincters are removed.
 
 ## Rectal Adjuvant Therapy
