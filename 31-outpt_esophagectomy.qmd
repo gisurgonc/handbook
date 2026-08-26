@@ -12,11 +12,17 @@ Patient are typically discharged on:
 -   gabapentin 300mg tid (liquid)
 -   oxycodone elixir 5mg q6 hrs prn
 
+Acetaminophen can be continued as long as needed, but they should decrease to 3000mg/day maximum as an outpatient.
+
+Gabapentin is generally stopped soon after discharge, unless patients have been taking it preop.
+
 If patients need additional oxycodone, this is renewed 2 weeks at a time, typically to correspond to a clinic day. Their current daily usage at the time of their first postop visit is estimated, and the first prescription plans for the same daily amount for a two week period. If they are taking 5mg of oxycodone 5 times per day, a prescription is prepared for 5 x 14 = 70 doses. The prescription is annotated "Two week supply at 5 doses per day". Patients are told the prescription will be renewed 2 weeks later at a reduced dose (typically one fewer dose per day). If the oxycodone bottle is lost, patients are prescribed tramadol (50mg q6 hours). Patient are told that if they need long-term pain management, they will need the assistance of their primary care provider.
 
 Patients are instructed that they are not "cleared" for driving as long as they are taking oxycodone. They need to be pain-free prior to driving.
 
 **Cardiovascular**
+
+Patients are encouraged to resume aerobic exercise immediately.  No heavy lifting (>20#) for 6 weeks postop.
 
 Beta blockers are used around the time of surgery to prevent atrial fibrillation. Management depends upon patient's preoperative medications:
 
@@ -26,7 +32,7 @@ Beta blockers are used around the time of surgery to prevent atrial fibrillation
 
 [Patients taking beta-blockers]{.underline} are kept on their beta blockers in the hospital and after surgery
 
-If patients have been experienced atrial fibrillation in the hospital or have new cardiac medicines, they will need cardiology follow up for management. Typically this is amiodarone.
+If patients have been experienced atrial fibrillation in the hospital or have new cardiac medicines, they will need cardiology follow up for management. Typically this is amiodarone (or digoxin)
 
 **Respiratory**
 
@@ -48,7 +54,7 @@ Tube feeds are typically run for 16 hours nocturnal - 5 cartons for men (75mL/ho
 
 [Diabetics on Tube Feeds receiving insulin](#outpt_tubefeeds_diabetes) require special management.
 
-70% of patient are taking oral liquids when discharged, including protein shakes. For patients that can get one Premier protein, this represents 30gm of protein, which is the equivalent of 2 cartons of tube feeds. These patients can often have their tube feeds decreased to 3 cartons/night, which allows them to run for only 12 hours.
+Most patient are taking oral liquids when discharged, including protein shakes. For patients that can get one Premier protein, this represents 30gm of protein, which is the equivalent of 2 cartons of tube feeds. These patients can often have their tube feeds decreased to 3 cartons/night, which allows them to run for only 12 hours.
 
 **Diarrhea** Loose stools during the day are to be expected, but diarrhea at night is problematic both for sleep and quality of life. This may require a change in formula from intact protein (Osmolite 1.5) to a peptide formula (Vital 1.5). If patients are taking enough protein orally through protein shakes, it may be possible to decrease the rate of tube feeds.
 
