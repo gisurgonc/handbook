@@ -1,0 +1,51 @@
+# Post-Esophagectomy/Total Gastrectomy Diet {#diet_postesophagectomy}
+
+
+| **Timeframe:**                | **Diet/EN:**                                                                                                                                             |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Following discharge           | Patient follows DC orders (EN x 16 hours + 4oz protein shake Q1 hour)                                                                                    |
+| 1<sup>st</sup> follow up appt | Phase 1 diet + decrease to 4 cartons of EN (running x 12 hours)<br>• Key is just making sure its running for 12 hours                                    |
+| 1 week later                  | Phase 2 diet + decrease to 3 cartons of EN                                                                                                               |
+| 1 week later                  | Long term esophagectomy diet + decrease to 3 cartons of EN every other night<br><br>\*pt to flush tube with H20 on nights they are not providing formula |
+| 1 week later                  | Long term esophagectomy diet, stop EN feeds                                                                                                              |
+| 2 weeks later                 | Remove Jtube in clinic as long as maintaining weight and consuming adequately                                                                            |
+
+- **Phase 1 diet:** (~1 week after discharge) = first FU appt in clinic
+  - Diet: ALTERNATE 4oz of soft foods with 4oz of protein shakes every 1-2 hours
+    - Soft foods include mashed potatoes, rice, eggs, grits, ground meats, bananas, etc.
+      - Patients can try different soft foods. Just encourage pt to avoid anything "hard, crunchy, or tough"
+    - Protein shakes: premier protein, ensure max protein
+      - Encourage high protein and low carbohydrate supplements due to the possibility of dumping syndrome.
+  - EN: Continue running EN nocturnally
+    - Typically decreased by 1 carton from discharge orders (~4 cartons).
+      - Attempt to run EN x 12 hours, might need to increase rate to achieve this.
+- **Phase 2 diet:**
+  - If the patient has tolerated phase 1 diet for at least a week, they can advance to a phase 2 diet
+  - Diet: ALTERNATE 8oz of soft food with 8oz of protein shakes every 1-2 hours
+  - EN: Continue running EN nocturnally
+    - Typically decrease EN again by 1 carton (3 cartons)
+- **Long Term Esophagectomy Diet:**
+  - If the patient has tolerated phase 2 diet for at least 1 week, they can advance to a long term esophagectomy diet
+  - Diet: Volume as tolerated, consuming small frequent meals/snacks + supplements during the day.
+    - Goal of 2 cups or greater of volume per meal
+  - EN: Along with the long term esophagectomy diet, the patient will begin to provide EN every other night (3 cartons) x 1 week.
+    - The patient needs to flush their tube with H20 daily for patency when they are not providing formula through their tube.
+  - After a week of long term esophagectomy diet + EN every other night, the patient will stop their EN feeds. They will flush their tube daily for patency. The patient will not run their feeding tube x 2 weeks prior to Jtube removal.
+    - Patient must be able to consume adequately and maintain their weight prior to Jtube removal
+    - If a patient is getting further chemo s/p surgery, would recommend keeping in feeding tube until we know how they will tolerate further treatment.
+      - Jtube is removed within the LCI clinic
+- Other Notes:
+- The patient typically moves through these phases one week at a time. If they are struggling (either with volume or weight) they stay at their current phase/diet until tolerating.
+- Large volume meals are not out of the question for these patients, but they tend to tolerate smaller frequent meals during the day
+- Supplement options:
+  - Want to choose a high protein, low carbohydrate supplement to avoid dumping
+    - Ensure High Protein, Ensure Max, Premier Protein
+
+**Partial Gastrectomy Diet Advancement after discharge:**
+
+| **Timeframe:**                | **Diet/EN:**                                                                                                   |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Following discharge           | Discharged home on Full liquid diets<br>• Most of these patients are doing >1 cup at each meal of liquids      |
+| 1<sup>st</sup> follow up appt | Advance to soft foods<br>• Encourage they start with 1/2 cup of food and can increase depending upon tolerance |
+| 1 week later                  | Go back to a Regular consistency diet                                                                          |
+| 1 week later                  | Assess how they are doing on a regular diet, sign off if they are doing well.                                  |
